@@ -1,0 +1,330 @@
+/* =========================================================
+   트렌디 네오 팝 & 오로라 다크 테마 (형광 라임 + 바이올렛)
+   ========================================================= */
+:root {
+  --bg-main: #0f0c29;
+  --surface: #1e193b;
+  --surface-hover: #2b2454;
+  --neon-lime: #ccff00;        /* 쨍한 형광 라임 */
+  --neon-pink: #ff2a85;        /* 핫 핑크 포인트 */
+  --neon-cyan: #00f0ff;        /* 사이버 민트 */
+  --ink: #ffffff;
+  --muted: #b4b0d8;
+}
+
+/* ---------- jQuery Mobile 기본 테마 강제 덮어쓰기 ---------- */
+html,
+body,
+.ui-page,
+.ui-page-theme-a,
+.ui-page-theme-b,
+.ui-content {
+  background: linear-gradient(135deg, #0f0c29 0%, #302b63 50%, #24243e 100%) !important;
+  background-attachment: fixed !important;
+  color: var(--ink) !important;
+  font-family: "Pretendard", "Noto Sans KR", "Apple SD Gothic Neo", sans-serif !important;
+  text-shadow: none !important;
+}
+
+/* ---------- 헤더 (상단 바 완전 변신) ---------- */
+.ui-header,
+.ui-header.ui-bar-a,
+.ui-header.ui-bar-b,
+.ui-header.ui-bar-inherit {
+  background: linear-gradient(90deg, #ff2a85 0%, #7928ca 100%) !important;
+  border: 0 !important;
+  border-bottom: 3px solid var(--neon-lime) !important;
+  box-shadow: 0 4px 20px rgba(255, 42, 133, 0.5) !important;
+}
+
+.ui-header .ui-title {
+  margin: 0 !important;
+  padding: 1.1em 1em !important;
+  font-size: 1.15em !important;
+  font-weight: 900 !important;
+  color: #ffffff !important;
+  letter-spacing: 0.02em !important;
+  text-shadow: 2px 2px 0px #0f0c29 !important;
+}
+
+.ui-header .ui-btn {
+  background: var(--neon-lime) !important;
+  color: #0f0c29 !important;
+  border-radius: 999px !important;
+  font-weight: 900 !important;
+  border: 2px solid #0f0c29 !important;
+  box-shadow: 2px 2px 0px #0f0c29 !important;
+}
+
+/* ---------- 푸터 ---------- */
+.ui-footer,
+.ui-footer.ui-bar-a,
+.ui-footer.ui-bar-b,
+.ui-footer.ui-bar-inherit {
+  background: #09071a !important;
+  border-top: 2px solid var(--neon-cyan) !important;
+  color: var(--neon-cyan) !important;
+  text-align: center !important;
+  padding: 1.1em 1em !important;
+  font-size: 0.82em !important;
+  font-weight: 700 !important;
+}
+.ui-footer p { margin: 0; }
+
+/* ---------- 홈: 히어로 카드 ---------- */
+.hero {
+  position: relative;
+  height: 220px;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 3px solid var(--neon-lime);
+  box-shadow: 6px 6px 0px var(--neon-pink);
+}
+.hero img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.hero-caption {
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  padding: 2.5em 1.2em 1.1em;
+  background: linear-gradient(to top, rgba(15, 12, 41, 0.96) 20%, rgba(15, 12, 41, 0));
+}
+.hero-caption h2 {
+  margin: 0 0 0.3em;
+  font-size: 1.25em;
+  font-weight: 900;
+  color: var(--neon-lime);
+}
+.hero-caption p {
+  margin: 0;
+  font-size: 0.85em;
+  color: var(--neon-cyan);
+  font-weight: 600;
+}
+
+.lead {
+  margin: 1.5em 0 1.2em;
+  font-size: 0.9em;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+/* ---------- 홈: 메뉴 버튼 (네오 브루탈리즘 팝 스타일) ---------- */
+.menu-list { margin: 0 0 1.2em !important; }
+.menu-list > li { border: 0 !important; margin-bottom: 0.8em !important; }
+.menu-list > li > a.ui-btn {
+  padding: 1.15em 1.2em !important;
+  background: var(--surface) !important;
+  border: 2px solid var(--neon-cyan) !important;
+  border-radius: 14px !important;
+  color: #ffffff !important;
+  font-size: 1.05em !important;
+  font-weight: 800 !important;
+  box-shadow: 4px 4px 0px var(--neon-cyan) !important;
+  transition: all 0.15s ease !important;
+}
+.menu-list > li > a.ui-btn:hover,
+.menu-list > li > a.ui-btn:focus {
+  background: var(--neon-lime) !important;
+  border-color: #0f0c29 !important;
+  color: #0f0c29 !important;
+  box-shadow: 4px 4px 0px var(--neon-pink) !important;
+  transform: translate(-2px, -2px);
+}
+
+.step-card {
+  margin-top: 1em;
+  padding: 1.2em;
+  background: rgba(255, 42, 133, 0.15);
+  border: 2px dashed var(--neon-pink);
+  border-radius: 16px;
+}
+.step-badge {
+  display: inline-block;
+  padding: 0.3em 1em;
+  border-radius: 999px;
+  background: var(--neon-pink);
+  color: #ffffff;
+  font-size: 0.8em;
+  font-weight: 900;
+  letter-spacing: 0.06em;
+}
+.step-card p {
+  margin: 1em 0 0;
+  font-size: 0.88em;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+/* ---------- 궁궐 소개 (아코디언) ---------- */
+.intro-title {
+  margin: 0.2em 0 0.4em;
+  font-size: 1.4em;
+  font-weight: 900;
+  color: var(--neon-lime);
+}
+.intro-sub {
+  margin: 0 0 1.2em;
+  font-size: 0.9em;
+  color: var(--muted);
+}
+
+.ui-collapsible-set .ui-collapsible { margin: 0 0 0.8em !important; }
+.ui-collapsible-set .ui-collapsible-heading-toggle {
+  background: var(--surface) !important;
+  border: 2px solid var(--neon-lime) !important;
+  border-radius: 12px !important;
+  color: var(--neon-lime) !important;
+  font-weight: 800 !important;
+  padding: 1em 1em 1em 2.6em !important;
+}
+.ui-collapsible-set .ui-collapsible:not(.ui-collapsible-collapsed) > .ui-collapsible-heading > .ui-collapsible-heading-toggle {
+  background: var(--neon-lime) !important;
+  color: #0f0c29 !important;
+  border-radius: 12px 12px 0 0 !important;
+}
+.ui-collapsible-set .ui-collapsible-content {
+  background: var(--surface) !important;
+  border: 2px solid var(--neon-lime) !important;
+  border-top: 0 !important;
+  border-radius: 0 0 12px 12px !important;
+  padding: 1.1em !important;
+  color: #ffffff !important;
+}
+.ui-collapsible-content strong { color: var(--neon-cyan); }
+
+/* ---------- 영상 / 음악 / 안내 ---------- */
+.page-title {
+  margin: 0.2em 0 0.7em;
+  text-align: center;
+  font-size: 1.5em;
+  font-weight: 900;
+  color: var(--neon-lime);
+}
+.note-box {
+  margin: 0 0 1.2em;
+  padding: 0.9em 1.1em;
+  border-left: 5px solid var(--neon-pink);
+  border-radius: 0 12px 12px 0;
+  background: rgba(255, 42, 133, 0.2);
+  color: #ffffff;
+  font-weight: 800;
+}
+.section-label {
+  margin: 1.3em 0 0.5em;
+  font-size: 1em;
+  font-weight: 800;
+  color: var(--neon-cyan);
+}
+
+.video-wrap, video.local-video, .cover {
+  border-radius: 16px;
+  border: 2px solid var(--neon-cyan);
+  box-shadow: 0 8px 25px rgba(0, 240, 255, 0.25);
+}
+.video-wrap { position: relative; padding-top: 56.25%; overflow: hidden; background: #000; }
+.video-wrap iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+video.local-video, .cover { display: block; width: 100%; }
+
+audio { display: block; width: 100%; margin: 0 0 1em; }
+.caption { margin: 0.8em 0 1em; font-size: 0.85em; color: var(--muted); }
+.help-link {
+  display: inline-block;
+  margin: 0.2em 0 0.8em;
+  font-size: 0.88em;
+  font-weight: 700;
+  color: var(--neon-lime) !important;
+}
+
+.nav-row { display: flex; gap: 0.8em; margin-top: 1.2em; }
+.nav-row .ui-btn,
+.nav-row .ui-btn:visited {
+  flex: 1;
+  margin: 0 !important;
+  padding: 0.95em 0.5em !important;
+  background: var(--neon-lime) !important;
+  border: 2px solid #0f0c29 !important;
+  border-radius: 12px !important;
+  color: #0f0c29 !important;
+  font-size: 1em !important;
+  font-weight: 900 !important;
+  box-shadow: 4px 4px 0px var(--neon-pink) !important;
+}
+.nav-row .ui-btn:hover {
+  background: var(--neon-cyan) !important;
+  box-shadow: 4px 4px 0px var(--neon-lime) !important;
+}
+
+/* 안내 다이얼로그 */
+#media-help .ui-content { background: var(--surface) !important; color: #fff !important; }
+#media-help .ui-btn {
+  background: var(--neon-pink) !important;
+  color: #fff !important;
+  border-radius: 12px !important;
+  font-weight: 800 !important;
+}
+
+/* ---------- 갤러리 / 팝업 ---------- */
+.home-btn.ui-btn {
+  background: var(--neon-lime) !important;
+  border: 2px solid #0f0c29 !important;
+  border-radius: 999px !important;
+  color: #0f0c29 !important;
+  font-weight: 900 !important;
+  padding: 0.6em 1.1em !important;
+  margin-top: 0.75em !important;
+}
+.gallery-lead { margin: 0.4em 0 1em; font-size: 0.9em; color: var(--muted); }
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85em;
+  max-width: 720px;
+  margin: 0 auto;
+}
+.gallery-item {
+  display: block;
+  overflow: hidden;
+  background: var(--surface) !important;
+  border: 2px solid var(--neon-cyan) !important;
+  border-radius: 16px !important;
+  text-decoration: none !important;
+  box-shadow: 4px 4px 0px var(--neon-pink) !important;
+  transition: transform 0.2s ease !important;
+}
+.gallery-thumb { display: block; overflow: hidden; aspect-ratio: 4 / 3; }
+.gallery-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform 0.3s ease; }
+.gallery-caption {
+  display: block;
+  padding: 0.85em;
+  font-size: 0.85em;
+  font-weight: 800;
+  color: var(--neon-lime) !important;
+}
+
+@media (hover: hover) {
+  .gallery-item:hover {
+    transform: translate(-3px, -3px);
+    border-color: var(--neon-lime) !important;
+    box-shadow: 6px 6px 0px var(--neon-cyan) !important;
+  }
+  .gallery-item:hover .gallery-thumb img { transform: scale(1.08); }
+  .gallery-item:hover .gallery-caption {
+    background: var(--neon-lime) !important;
+    color: #0f0c29 !important;
+  }
+}
+
+#photoPopup {
+  background: #1a1438 !important;
+  border: 3px solid var(--neon-lime) !important;
+  border-radius: 18px !important;
+  box-shadow: 0 0 35px rgba(204, 255, 0, 0.4) !important;
+}
+#photoPopup .popup-body { padding: 2.6em 0.9em 1.1em; text-align: center; }
+#photoPopup .popup-img { display: block; margin: 0 auto; max-width: 100%; height: auto; border-radius: 10px; }
+#photoPopup .popup-caption { margin: 0.9em 0 0; font-size: 1.1em; font-weight: 900; color: var(--neon-lime); }
